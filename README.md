@@ -15,6 +15,12 @@ Markdown 论文的参考文献核验工具：**结构检查**（悬空 / 列而�
 ## 安装
 
 ```bash
+pip install paperref
+```
+
+或者从 GitHub 安装：
+
+```bash
 pip install git+https://github.com/yin37/paperref.git
 ```
 

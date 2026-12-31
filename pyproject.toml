@@ -22,5 +22,10 @@ classifiers = [
 [project.scripts]
 paperref = "paperref.cli:main"
 
+[project.urls]
+Homepage = "https://github.com/yin37/paperref"
+"Bug Tracker" = "https://github.com/yin37/paperref/issues"
+PyPI = "https://pypi.org/project/paperref/"
+
 [tool.setuptools.packages.find]
 include = ["paperref*"]
