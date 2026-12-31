@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "paperref"
+version = "0.1.0"
+description = "Markdown 论文的参考文献核验：结构检查、引用上下文对照、Crossref DOI 题录比对"
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+authors = [
+  { name = "yin37" },
+]
+keywords = ["references", "citation", "doi", "crossref", "markdown", "academic-writing"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+  "Topic :: Text Processing :: Markup :: Markdown",
+]
+
+[project.scripts]
+paperref = "paperref.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["paperref*"]
